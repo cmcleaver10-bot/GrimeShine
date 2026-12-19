@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-labelledby="gtsLogoTitle">
+  <title id="gtsLogoTitle">Grime To Shine Power Washing Logo</title>
+  <defs>
+    <path id="topArc" d="M 48,118 A 96,86 0 0,1 232,118" fill="none"/>
+    <linearGradient id="shieldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141915"/>
+      <stop offset="100%" stop-color="#090c0a"/>
+    </linearGradient>
+    <linearGradient id="limeAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b4f24b"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded shield crest inspired by Grime To Shine's branded apparel -->
+  <path d="M140 16
+           C202 16 244 40 256 62
+           C262 72 260 88 256 106
+           L236 196
+           C231 218 214 234 192 238
+           L140 248
+           L88 238
+           C66 234 49 218 44 196
+           L24 106
+           C20 88 18 72 24 62
+           C36 40 78 16 140 16 Z"
+        fill="url(#shieldBg)"
+        stroke="#FFFFFF"
+        stroke-width="6.5"
+        stroke-linejoin="round"/>
+
+  <!-- Subtle inner lime trim -->
+  <path d="M140 26
+           C196 26 235 47 246 67
+           C250 75 249 88 245 104
+           L226 191
+           C222 210 208 224 189 228
+           L140 237
+           L91 228
+           C72 224 58 210 54 191
+           L35 104
+           C31 88 30 75 34 67
+           C45 47 84 26 140 26 Z"
+        fill="none"
+        stroke="#A3E635"
+        stroke-width="1.8"
+        stroke-opacity="0.45"/>
+
+  <!-- Top curved banner text -->
+  <text fill="#FFFFFF"
+        font-family="'Barlow Condensed', 'Arial Narrow', Impact, sans-serif"
+        font-weight="800"
+        font-size="30"
+        letter-spacing="2.2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">GRIME TO SHINE</textPath>
+  </text>
+
+  <!-- Crisp center line-art: roof/home + pressure spray fan + water shine sparkles -->
+  <g stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Home silhouette -->
+    <path d="M84 134 L140 96 L196 134"/>
+    <path d="M100 124 L100 162 L180 162 L180 124"/>
+    <!-- Clean driveway flare lines -->
+    <path d="M124 162 L114 176 M156 162 L166 176" stroke="#A3E635" stroke-width="3"/>
+    <!-- Garage/door detail -->
+    <rect x="123" y="136" width="34" height="26" rx="2" stroke-width="3"/>
+  </g>
+
+  <!-- Dynamic lime pressure-spray wand & fan burst -->
+  <g stroke="url(#limeAccent)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="66" y1="158" x2="108" y2="140" stroke-width="4.5"/>
+    <path d="M111 139 L136 122" stroke-width="2.4" opacity="0.95"/>
+    <path d="M112 139 L142 133" stroke-width="2.6"/>
+    <path d="M111 139 L139 146" stroke-width="2.4" opacity="0.95"/>
+    <path d="M111 139 L131 153" stroke-width="1.8" opacity="0.7"/>
+  </g>
+
+  <!-- Shine sparkles -->
+  <g fill="#A3E635">
+    <path d="M196 96 L199 105 L208 108 L199 111 L196 120 L193 111 L184 108 L193 105 Z"/>
+    <path d="M82 104 L84 109 L89 111 L84 113 L82 118 L80 113 L75 111 L80 109 Z" fill="#FFFFFF"/>
+    <circle cx="176" cy="94" r="2.6" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Service label -->
+  <text x="140" y="203"
+        fill="url(#limeAccent)"
+        font-family="'Barlow Condensed', 'Arial Narrow', sans-serif"
+        font-weight="800"
+        font-size="25"
+        letter-spacing="2.4"
+        text-anchor="middle">POWER WASHING</text>
+
+  <!-- Subtle bottom rule -->
+  <line x1="94" y1="214" x2="186" y2="214" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.35" stroke-linecap="round"/>
+  <text x="140" y="227"
+        fill="#E4F9C2"
+        font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+        font-weight="700"
+        font-size="9.5"
+        letter-spacing="2.2"
+        text-anchor="middle">ELVERSON, PA</text>
+
+  <!-- Phone number below shield -->
+  <text x="140" y="270"
+        fill="#A3E635"
+        font-family="'Barlow Condensed', 'Arial Narrow', sans-serif"
+        font-weight="800"
+        font-size="21"
+        letter-spacing="2"
+        text-anchor="middle">484-798-2067</text>
+</svg>
